@@ -1,0 +1,86 @@
+{
+  "general": {
+    "language": "en"
+  },
+  "bar": {
+    "modules": {
+      "left": [
+        "left",
+        "media"
+      ],
+      "center": [
+        "timedate",
+        "info",
+        "weather"
+      ],
+      "right": [
+        "timetable",
+        "tray",
+        [
+          "wifi",
+          "bt",
+          "vol",
+          "bat"
+        ]
+      ]
+    },
+    "groupColors": {
+      "g_kb": "#bcc2ff",
+      "g_wifi": "#5e3c54"
+    },
+    "sysmonStats": [
+      "cpu",
+      "ram",
+      "temp",
+      "disk"
+    ],
+    "menuItems": [
+      "settings",
+      "clipboard",
+      "colorpicker"
+    ],
+    "menuStyle": "button",
+    "wifiShowIcon": true,
+    "btShowName": false,
+    "kbShowIcon": true,
+    "mediaInfoMode": "duration",
+    "mediaWidth": 170,
+    "mediaShowControls": false,
+    "mediaShowIcon": true,
+    "mediaHideWhenIdle": false,
+    "autohide": false,
+    "position": "top",
+    "timetableStyle": "text",
+    "width": 100,
+    "autohideTimeout": 1700,
+    "style": "modular",
+    "distinctPills": false,
+    "trayStyle": "default",
+    "trayAccent": "mauve",
+    "wifiShowName": false
+  },
+  "launcher": {
+    "appLayout": "grid",
+    "searchProvider": "duckduckgo",
+    "terminalCommand": "alacritty -e",
+    "position": "center"
+  },
+  "weatherAlerts": {
+    "enabled": false
+  },
+  "dock": {
+    "enabled": false
+  },
+  "display": {
+    "monitors": {
+      "eDP-1": {
+        "scale": 1.25
+      }
+    }
+  },
+  "theme": {
+    "elementOpacity": 100,
+    "borderRadius": 0,
+    "blurBackground": false
+  }
+}
